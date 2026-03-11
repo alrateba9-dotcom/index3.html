@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ℬ𝓇𝒶𝓏𝒾𝓁𝒾𝒶𝓃</title>
+
+<!-- أيقونة الموقع -->
+<link rel="icon" href="data:image/svg+xml,
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
+<text y='.9em' font-size='90'>🌍</text>
+</svg>">
+
+<link rel="stylesheet" href="index3.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+<script src="index.js" defer></script>
+</head>
+
+<body>
+
+<div class="top-bar">
+  <h2 id="page-title">
+    <span class="white-text">مرحباً بكم في متجر </span>
+    <span class="fire-text">ℬ𝓇𝒶𝓏𝒾𝓁𝒾𝒶𝓃</span>
+  </h2>
+
+  <div class="menu-icons">
+    <button onclick="openSection('home')" class="menu-btn">
+      <span class="icon">🏠</span>
+      <span>الصفحة الرئيسية</span>
+    </button>
+
+    <button onclick="openSection('gems')" class="menu-btn">
+      <span class="icon gem">💎</span>
+      <span>شحن جواهر فري فاير</span>
+    </button>
+
+    <!-- زر التواصل عبر واتساب (تم تعديل الرابط النهائي) -->
+    <a href="https://wa.me/963982388119?text=مرحبا%20اريد%20الاستفسار%20عن%20الشحن" 
+       target="_blank" 
+       class="menu-btn whatsapp">
+      <span class="icon">📞</span>
+      <span>تواصل عبر واتساب</span>
+    </a>
+  </div>
+</div>
+
+<div id="home" class="section active">
+  <h3>مرحبا بكم في متجر <span class="fire-text">ℬ𝓇𝒶𝓏𝒾𝓁𝒾𝒶𝓃</span></h3>
+</div>
+
+<div id="gems" class="section">
+  <button onclick="addImage('gems')" class="add-btn">+ إضافة منتج</button>
+  <div class="images-container" id="gems-container"></div>
+</div>
+
+</body>
+</html>

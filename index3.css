@@ -1,0 +1,197 @@
+/* الخط العام */
+body{
+  margin:0;
+  background:#0f1c2e;
+  font-family:'Cairo',sans-serif;
+  color:white;
+}
+
+/* الشريط العلوي */
+.top-bar{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:15px 20px;
+  background:#142c4a;
+  box-shadow:0 0 15px rgba(0,0,0,0.5);
+}
+
+/* العنوان */
+#page-title{
+  text-align:center;
+  font-weight:600;
+  font-size:32px;
+  margin:0;
+  padding:0;
+}
+
+.white-text{
+  color:white;
+  font-size:24px;
+}
+
+.fire-text{
+  background: linear-gradient(45deg, #ff4e00, #ffb200);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size:36px;
+  font-weight:700;
+}
+
+/* القائمة */
+.menu-icons{
+  display:flex;
+  gap:30px;
+  align-items:center;
+  margin-top:10px;
+}
+
+.menu-btn{
+  background:none;
+  border:none;
+  color:white;
+  font-size:18px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  cursor:pointer;
+  transition:0.3s;
+  text-decoration: none; /* لإزالة الخط تحت روابط واتساب */
+}
+
+.menu-btn:hover{
+  color:#00c3ff;
+}
+
+/* الايقونات */
+.icon{
+  font-size:26px;
+}
+
+.whatsapp .icon{
+  background:#25D366;
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.gem{
+  color:#00c3ff;
+}
+
+/* الصفحات */
+.section{
+  display:none;
+  padding:20px;
+}
+
+.section.active{
+  display:block;
+}
+
+/* زر إضافة المنتج */
+.add-btn{
+  padding:10px 15px;
+  border:none;
+  background:#00c3ff;
+  color:white;
+  cursor:pointer;
+  border-radius:5px;
+}
+
+/* المنتجات */
+.images-container{
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  margin-top:20px;
+  justify-content:center;
+}
+
+/* البطاقة الذهبية */
+.image-box{
+  width:250px;
+  background: linear-gradient(145deg, #1b1b1b, #333);
+  border-radius:10px;
+  padding:15px;
+  text-align:center;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.7);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.image-box:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(255, 215, 0, 1);
+}
+
+.image-box img{
+  width:100%;
+  border-radius:8px;
+}
+
+.image-box h3{
+  color: #FFD700;
+  font-weight:700;
+  margin:10px 0 5px 0;
+}
+
+.image-box .price{
+  color:#FFD700;
+  font-weight:bold;
+  font-size:18px;
+  margin-top:5px;
+}
+
+.image-box p{
+  margin-top:10px;
+}
+
+/* زر شراء واتساب */
+.buy-btn{
+  background:#FFD700;
+  color:#1b1b1b;
+  border:none;
+  padding:10px;
+  width:100%;
+  margin-top:10px;
+  cursor:pointer;
+  border-radius:5px;
+  font-size:16px;
+  transition:0.3s;
+}
+
+.buy-btn:hover{
+  background: #FFC700;
+  box-shadow:0 0 10px #FFD700;
+}
+
+/* زر تعديل وحذف */
+.edit-btn, .delete-btn{
+  background:red;
+  border:none;
+  color:white;
+  padding:5px 10px;
+  margin-top:10px;
+  cursor:pointer;
+  border-radius:5px;
+}
+
+/* responsive للموبايل */
+@media (max-width:768px){
+  .top-bar{
+    flex-direction:column;
+    gap:10px;
+  }
+  .menu-icons{
+    flex-direction:column;
+  }
+  .images-container{
+    justify-content:center;
+  }
+  .image-box{
+    width:90%;
+  }
+}
